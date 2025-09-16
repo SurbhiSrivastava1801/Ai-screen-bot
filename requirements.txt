@@ -1,0 +1,22 @@
+# Core automation dependencies
+pyautogui>=0.9.54
+pillow>=10.0.0
+opencv-python>=4.8.0
+pytesseract>=0.3.10
+
+# Data validation and parsing
+pydantic>=2.0.0
+jsonschema>=4.17.0
+
+# LLM integration
+openai>=1.0.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.0.0
+pytest-mock>=3.10.0
+
+# Logging and utilities
+colorama>=0.4.6

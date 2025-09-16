@@ -1,0 +1,30 @@
+{
+  "actions": [
+    {
+      "action": "open_app",
+      "app": "calculator"
+    },
+    {
+      "action": "wait",
+      "seconds": 2.0
+    },
+    {
+      "action": "click",
+      "x": 500,
+      "y": 400
+    },
+    {
+      "action": "wait",
+      "seconds": 0.5
+    },
+    {
+      "action": "screenshot",
+      "filename": "calculator_opened.png"
+    }
+  ],
+  "metadata": {
+    "description": "Open calculator and take screenshot",
+    "created_by": "ai_screen_bot",
+    "estimated_duration": 3.0
+  }
+}

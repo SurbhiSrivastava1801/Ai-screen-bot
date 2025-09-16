@@ -1,0 +1,25 @@
+{
+  "actions": [
+    {
+      "action": "type",
+      "text": "This is a simple typing test."
+    },
+    {
+      "action": "wait",
+      "seconds": 1.0
+    },
+    {
+      "action": "hotkey",
+      "keys": ["enter"]
+    },
+    {
+      "action": "type",
+      "text": "Second line of text."
+    }
+  ],
+  "metadata": {
+    "description": "Simple typing test with line breaks",
+    "created_by": "ai_screen_bot",
+    "estimated_duration": 2.0
+  }
+}
