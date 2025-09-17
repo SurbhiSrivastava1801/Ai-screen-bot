@@ -118,6 +118,11 @@ def get_app_launch_command(app_name: str) -> str:
             "windows": "start chrome",
             "mac": "open -a Safari",
             "linux": "google-chrome"
+        },
+        "comet": {
+            "windows": "start comet",
+            "mac": "open -a Comet",
+            "linux": "comet"
         }
     }
     

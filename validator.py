@@ -109,7 +109,7 @@ class PlanValidator:
     def __init__(self):
         self.allowed_apps = {
             'notepad', 'calculator', 'browser', 'textedit', 'gedit',
-            'chrome', 'firefox', 'safari', 'edge'
+            'chrome', 'firefox', 'safari', 'edge', 'comet'
         }
         self.max_actions = 50  # Prevent extremely long plans
         self.max_plan_duration = 1800  # 30 minutes max

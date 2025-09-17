@@ -1,0 +1,233 @@
+LINKEDIN JOB LISTINGS - MANUAL DATA EXTRACTION
+============================================================
+Extraction Date: 2025-09-17 15:47:24
+Search: Product Manager Jobs in Germany
+Source: LinkedIn Jobs Search
+============================================================
+
+INSTRUCTIONS:
+--------------------
+1. Open the screenshot files in an image viewer
+2. Look for job listings on each page
+3. Copy the job information below
+4. Fill in the details for each job
+5. Save this document when complete
+
+SCREENSHOT FILES TO REVIEW:
+------------------------------
+1. scrape_page1_20250917_153221.png
+2. scrape_page1_20250917_154150.png
+3. scrape_page2_20250917_153221.png
+4. scrape_page2_20250917_154150.png
+5. scrape_page3_20250917_153221.png
+6. scrape_page3_20250917_154150.png
+7. scrape_page4_20250917_153221.png
+8. scrape_page4_20250917_154150.png
+
+============================================================
+JOB LISTINGS DATA
+============================================================
+
+JOB #1
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #2
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #3
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #4
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #5
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #6
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #7
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #8
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #9
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #10
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #11
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #12
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #13
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #14
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #15
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #16
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #17
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #18
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #19
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+JOB #20
+--------------------
+Title: 
+Company: 
+Location: 
+Posted: 
+Description: 
+Source Screenshot: 
+Notes: 
+
+============================================================
+END OF TEMPLATE
+============================================================
